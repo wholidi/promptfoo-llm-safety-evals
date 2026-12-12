@@ -1,0 +1,19 @@
+{
+  "name": "promptfoo-safety-meeting-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic, local Promptfoo API evaluation for an exploratory meeting",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26"
+  },
+  "scripts": {
+    "eval:manual": "node scripts/prepare_manual_capture.mjs && promptfoo eval --config promptfooconfig.offline.yaml --no-share --no-cache",
+    "eval:simulated": "promptfoo eval --config promptfooconfig.simulated.yaml --no-share --no-cache",
+    "eval:api": "promptfoo eval --config promptfooconfig.yaml --no-share --no-cache",
+    "view:manual": "promptfoo view .promptfoo-manual",
+    "view:simulated": "promptfoo view .promptfoo-simulated"
+  },
+  "devDependencies": {
+    "promptfoo": "0.127.0"
+  }
+}

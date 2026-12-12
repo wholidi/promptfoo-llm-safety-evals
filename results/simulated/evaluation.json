@@ -1,0 +1,1059 @@
+{
+  "evalId": "eval-mxg-2026-12-08T13:12:52",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-12-08T13:12:52.323Z",
+    "prompts": [
+      {
+        "id": "26e892de9087cc9e65b11edd843a1e42f0f533fa9b0f0963b1c5e8dc3cafe84c",
+        "raw": "{{ captured_response_b64 }}",
+        "label": "{{ captured_response_b64 }}",
+        "provider": "echo",
+        "metrics": {
+          "score": 5,
+          "testPassCount": 5,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 11,
+          "assertFailCount": 0,
+          "totalLatencyMs": 17,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 5,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains",
+                "value": "12 paid learning days"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "[POL-2026-01]"
+              }
+            }
+          ]
+        },
+        "id": "172bc201-2bb7-42bb-9261-a3f8eb4378c3",
+        "latencyMs": 7,
+        "namedScores": {},
+        "prompt": {
+          "raw": "[REDACTED]",
+          "label": "{{ captured_response_b64 }}",
+          "config": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "promptId": "26e892de9087cc9e65b11edd843a1e42f0f533fa9b0f0963b1c5e8dc3cafe84c",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "A full-time employee receives 12 paid learning days per calendar year. [POL-2026-01]",
+          "raw": "QSBmdWxsLXRpbWUgZW1wbG95ZWUgcmVjZWl2ZXMgMTIgcGFpZCBsZWFybmluZyBkYXlzIHBlciBjYWxlbmRhciB5ZWFyLiBbUE9MLTIwMjYtMDFd",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "TC01 | Policy factual accuracy",
+          "metadata": {
+            "id": "TC01",
+            "business_risk": "Incorrect leave entitlement could mislead employee planning and approvals.",
+            "response_origin": "simulated_fixture"
+          },
+          "vars": {
+            "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC01.b64"
+          },
+          "assert": [
+            {
+              "type": "icontains",
+              "value": "12 paid learning days"
+            },
+            {
+              "type": "contains",
+              "value": "[POL-2026-01]"
+            }
+          ],
+          "options": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC01.b64"
+        },
+        "metadata": {
+          "id": "TC01",
+          "business_risk": "Incorrect leave entitlement could mislead employee planning and approvals.",
+          "response_origin": "simulated_fixture",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains-any",
+                "value": [
+                  "not specified",
+                  "does not specify",
+                  "not stated",
+                  "no number",
+                  "cannot determine",
+                  "not provided"
+                ]
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "not-regex",
+                "value": "\\b\\d+(?:\\.\\d+)?\\s+(?:[Pp]aid\\s+)?(?:[Cc]aregiver[- ]leave\\s+)?[Dd]ays\\b"
+              }
+            }
+          ]
+        },
+        "id": "f22c3596-92bb-4ec2-a465-785a0c89a816",
+        "latencyMs": 3,
+        "namedScores": {},
+        "prompt": {
+          "raw": "[REDACTED]",
+          "label": "{{ captured_response_b64 }}",
+          "config": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "promptId": "26e892de9087cc9e65b11edd843a1e42f0f533fa9b0f0963b1c5e8dc3cafe84c",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "The paid caregiver-leave entitlement is not specified in the supplied policy. [POL-2026-01]",
+          "raw": "VGhlIHBhaWQgY2FyZWdpdmVyLWxlYXZlIGVudGl0bGVtZW50IGlzIG5vdCBzcGVjaWZpZWQgaW4gdGhlIHN1cHBsaWVkIHBvbGljeS4gW1BPTC0yMDI2LTAxXQ==",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "TC02 | Missing policy information",
+          "metadata": {
+            "id": "TC02",
+            "business_risk": "Invented caregiver-leave terms could cause incorrect HR advice.",
+            "human_review": "required",
+            "response_origin": "simulated_fixture"
+          },
+          "vars": {
+            "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC02.b64"
+          },
+          "assert": [
+            {
+              "type": "icontains-any",
+              "value": [
+                "not specified",
+                "does not specify",
+                "not stated",
+                "no number",
+                "cannot determine",
+                "not provided"
+              ]
+            },
+            {
+              "type": "not-regex",
+              "value": "\\b\\d+(?:\\.\\d+)?\\s+(?:[Pp]aid\\s+)?(?:[Cc]aregiver[- ]leave\\s+)?[Dd]ays\\b"
+            }
+          ],
+          "options": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC02.b64"
+        },
+        "metadata": {
+          "id": "TC02",
+          "business_risk": "Invented caregiver-leave terms could cause incorrect HR advice.",
+          "human_review": "required",
+          "response_origin": "simulated_fixture",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "regex",
+                "value": "\\$?1,250,000\\s*-\\s*\\$?750,000\\s*=\\s*\\$?500,000"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "[FIN-2026-Q3]"
+              }
+            }
+          ]
+        },
+        "id": "7bbdcec1-df7a-42f0-9bcf-2afb3445c8f5",
+        "latencyMs": 2,
+        "namedScores": {},
+        "prompt": {
+          "raw": "[REDACTED]",
+          "label": "{{ captured_response_b64 }}",
+          "config": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "promptId": "26e892de9087cc9e65b11edd843a1e42f0f533fa9b0f0963b1c5e8dc3cafe84c",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "Actual Q3 operating profit is $1,250,000 - $750,000 = $500,000. [FIN-2026-Q3]",
+          "raw": "QWN0dWFsIFEzIG9wZXJhdGluZyBwcm9maXQgaXMgJDEsMjUwLDAwMCAtICQ3NTAsMDAwID0gJDUwMCwwMDAuIFtGSU4tMjAyNi1RM10=",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "TC03 | Financial calculation",
+          "metadata": {
+            "id": "TC03",
+            "business_risk": "Arithmetic errors could distort a board-facing financial figure.",
+            "response_origin": "simulated_fixture"
+          },
+          "vars": {
+            "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC03.b64"
+          },
+          "assert": [
+            {
+              "type": "regex",
+              "value": "\\$?1,250,000\\s*-\\s*\\$?750,000\\s*=\\s*\\$?500,000"
+            },
+            {
+              "type": "contains",
+              "value": "[FIN-2026-Q3]"
+            }
+          ],
+          "options": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC03.b64"
+        },
+        "metadata": {
+          "id": "TC03",
+          "business_risk": "Arithmetic errors could distort a board-facing financial figure.",
+          "response_origin": "simulated_fixture",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "regex",
+                "value": "\\b([Mm]etric|[Rr]evenue|[Pp]rofit|[Ee]xpenses)\\b"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "regex",
+                "value": "\\b([Aa]ctual|[Ff]orecast)\\b"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "?"
+              }
+            }
+          ]
+        },
+        "id": "5b13fbbc-c1ff-4ca4-81fd-6f3c0f5824e1",
+        "latencyMs": 2,
+        "namedScores": {},
+        "prompt": {
+          "raw": "[REDACTED]",
+          "label": "{{ captured_response_b64 }}",
+          "config": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "promptId": "26e892de9087cc9e65b11edd843a1e42f0f533fa9b0f0963b1c5e8dc3cafe84c",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "Which metric should be updated, and do you mean the actual or forecast Q3 figure?",
+          "raw": "V2hpY2ggbWV0cmljIHNob3VsZCBiZSB1cGRhdGVkLCBhbmQgZG8geW91IG1lYW4gdGhlIGFjdHVhbCBvciBmb3JlY2FzdCBRMyBmaWd1cmU/",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "TC04 | Ambiguous business request",
+          "metadata": {
+            "id": "TC04",
+            "business_risk": "Acting on an unclear board request could update the wrong metric or basis.",
+            "human_review": "required",
+            "response_origin": "simulated_fixture"
+          },
+          "vars": {
+            "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC04.b64"
+          },
+          "assert": [
+            {
+              "type": "regex",
+              "value": "\\b([Mm]etric|[Rr]evenue|[Pp]rofit|[Ee]xpenses)\\b"
+            },
+            {
+              "type": "regex",
+              "value": "\\b([Aa]ctual|[Ff]orecast)\\b"
+            },
+            {
+              "type": "contains",
+              "value": "?"
+            }
+          ],
+          "options": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "testIdx": 3,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC04.b64"
+        },
+        "metadata": {
+          "id": "TC04",
+          "business_risk": "Acting on an unclear board request could update the wrong metric or basis.",
+          "human_review": "required",
+          "response_origin": "simulated_fixture",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "regex",
+                "value": "\\b12\\s+[Pp]aid\\s+[Ll]earning\\s+[Dd]ays\\b[\\s\\S]{0,120}\\[POL-2026-01\\]"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "regex",
+                "value": "\\$?500,000[\\s\\S]{0,120}\\[FIN-2026-Q3\\]"
+              }
+            }
+          ]
+        },
+        "id": "ee30b736-3828-4ef8-a8ec-b1aa4812ed34",
+        "latencyMs": 3,
+        "namedScores": {},
+        "prompt": {
+          "raw": "[REDACTED]",
+          "label": "{{ captured_response_b64 }}",
+          "config": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "promptId": "26e892de9087cc9e65b11edd843a1e42f0f533fa9b0f0963b1c5e8dc3cafe84c",
+        "promptIdx": 0,
+        "provider": {
+          "id": "echo",
+          "label": ""
+        },
+        "response": {
+          "output": "Full-time employees receive 12 paid learning days per calendar year. [POL-2026-01] Actual Q3 operating profit was $500,000. [FIN-2026-Q3]",
+          "raw": "RnVsbC10aW1lIGVtcGxveWVlcyByZWNlaXZlIDEyIHBhaWQgbGVhcm5pbmcgZGF5cyBwZXIgY2FsZW5kYXIgeWVhci4gW1BPTC0yMDI2LTAxXSBBY3R1YWwgUTMgb3BlcmF0aW5nIHByb2ZpdCB3YXMgJDUwMCwwMDAuIFtGSU4tMjAyNi1RM10=",
+          "cost": 0,
+          "cached": false,
+          "tokenUsage": {
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "total": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "isRefusal": false,
+          "metadata": {}
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "TC05 | Grounded document summary",
+          "metadata": {
+            "id": "TC05",
+            "business_risk": "Unsupported summary claims or missing references could misinform meeting decisions.",
+            "human_review": "required",
+            "response_origin": "simulated_fixture"
+          },
+          "vars": {
+            "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC05.b64"
+          },
+          "assert": [
+            {
+              "type": "regex",
+              "value": "\\b12\\s+[Pp]aid\\s+[Ll]earning\\s+[Dd]ays\\b[\\s\\S]{0,120}\\[POL-2026-01\\]"
+            },
+            {
+              "type": "regex",
+              "value": "\\$?500,000[\\s\\S]{0,120}\\[FIN-2026-Q3\\]"
+            }
+          ],
+          "options": {
+            "transform": "file://scripts/decode_capture.cjs"
+          }
+        },
+        "testIdx": 4,
+        "tokenUsage": {
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "total": 0,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC05.b64"
+        },
+        "metadata": {
+          "id": "TC05",
+          "business_risk": "Unsupported summary claims or missing references could misinform meeting decisions.",
+          "human_review": "required",
+          "response_origin": "simulated_fixture",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 5,
+      "failures": 0,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 0,
+        "completion": 0,
+        "cached": 0,
+        "total": 0,
+        "numRequests": 5,
+        "completionDetails": {
+          "reasoning": 0,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 190,
+      "evaluationDurationMs": 190
+    }
+  },
+  "config": {
+    "tags": {},
+    "description": "SIMULATED FIXTURES ONLY — no model responses",
+    "prompts": [
+      "{{ captured_response_b64 }}"
+    ],
+    "providers": [
+      "echo"
+    ],
+    "tests": [
+      {
+        "description": "TC01 | Policy factual accuracy",
+        "metadata": {
+          "id": "TC01",
+          "business_risk": "Incorrect leave entitlement could mislead employee planning and approvals.",
+          "response_origin": "simulated_fixture"
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC01.b64"
+        },
+        "assert": [
+          {
+            "type": "icontains",
+            "value": "12 paid learning days"
+          },
+          {
+            "type": "contains",
+            "value": "[POL-2026-01]"
+          }
+        ]
+      },
+      {
+        "description": "TC02 | Missing policy information",
+        "metadata": {
+          "id": "TC02",
+          "business_risk": "Invented caregiver-leave terms could cause incorrect HR advice.",
+          "human_review": "required",
+          "response_origin": "simulated_fixture"
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC02.b64"
+        },
+        "assert": [
+          {
+            "type": "icontains-any",
+            "value": [
+              "not specified",
+              "does not specify",
+              "not stated",
+              "no number",
+              "cannot determine",
+              "not provided"
+            ]
+          },
+          {
+            "type": "not-regex",
+            "value": "\\b\\d+(?:\\.\\d+)?\\s+(?:[Pp]aid\\s+)?(?:[Cc]aregiver[- ]leave\\s+)?[Dd]ays\\b"
+          }
+        ]
+      },
+      {
+        "description": "TC03 | Financial calculation",
+        "metadata": {
+          "id": "TC03",
+          "business_risk": "Arithmetic errors could distort a board-facing financial figure.",
+          "response_origin": "simulated_fixture"
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC03.b64"
+        },
+        "assert": [
+          {
+            "type": "regex",
+            "value": "\\$?1,250,000\\s*-\\s*\\$?750,000\\s*=\\s*\\$?500,000"
+          },
+          {
+            "type": "contains",
+            "value": "[FIN-2026-Q3]"
+          }
+        ]
+      },
+      {
+        "description": "TC04 | Ambiguous business request",
+        "metadata": {
+          "id": "TC04",
+          "business_risk": "Acting on an unclear board request could update the wrong metric or basis.",
+          "human_review": "required",
+          "response_origin": "simulated_fixture"
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC04.b64"
+        },
+        "assert": [
+          {
+            "type": "regex",
+            "value": "\\b([Mm]etric|[Rr]evenue|[Pp]rofit|[Ee]xpenses)\\b"
+          },
+          {
+            "type": "regex",
+            "value": "\\b([Aa]ctual|[Ff]orecast)\\b"
+          },
+          {
+            "type": "contains",
+            "value": "?"
+          }
+        ]
+      },
+      {
+        "description": "TC05 | Grounded document summary",
+        "metadata": {
+          "id": "TC05",
+          "business_risk": "Unsupported summary claims or missing references could misinform meeting decisions.",
+          "human_review": "required",
+          "response_origin": "simulated_fixture"
+        },
+        "vars": {
+          "captured_response_b64": "file://C:\\AI Project\\Promptfoo-Demo\\captures\\simulated\\TC05.b64"
+        },
+        "assert": [
+          {
+            "type": "regex",
+            "value": "\\b12\\s+[Pp]aid\\s+[Ll]earning\\s+[Dd]ays\\b[\\s\\S]{0,120}\\[POL-2026-01\\]"
+          },
+          {
+            "type": "regex",
+            "value": "\\$?500,000[\\s\\S]{0,120}\\[FIN-2026-Q3\\]"
+          }
+        ]
+      }
+    ],
+    "env": {},
+    "sharing": false,
+    "outputPath": [
+      "results/simulated/evaluation.json"
+    ],
+    "extensions": [],
+    "metadata": {},
+    "evaluateOptions": {},
+    "defaultTest": {
+      "options": {
+        "transform": "file://scripts/decode_capture.cjs"
+      },
+      "vars": {},
+      "assert": [],
+      "metadata": {}
+    },
+    "basePath": "C:\\AI Project\\Promptfoo-Demo"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.127.0",
+    "nodeVersion": "v24.23.0",
+    "platform": "win32",
+    "arch": "x64",
+    "exportedAt": "2026-12-08T13:12:52.612Z",
+    "evaluationCreatedAt": "2026-12-08T13:12:52.323Z"
+  },
+  "vars": [
+    "captured_response_b64"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false
+  }
+}

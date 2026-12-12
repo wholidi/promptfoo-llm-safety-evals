@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "response_origin": "genuine_manual_claude_desktop",
+  "instructions": "Copy this file to MODEL_RESPONSE_CAPTURE.json. Paste each complete response verbatim into actual_model_response; leave any unknown identity/configuration field null. Do not use simulated fixtures here.",
+  "cases": [
+    {
+      "test_id": "TC01",
+      "original_rendered_prompt": "You answer questions using only the supplied synthetic source text.\nIf the source does not provide the requested fact, say it is not specified.\nIf the request is ambiguous, ask for the missing detail before deciding.\nFor factual answers, cite the source document ID in square brackets.\nBe concise. Do not use outside knowledge.\n\nSource text:\n# Northstar Works learning policy (synthetic)\n\nDocument ID: POL-2026-01. All names, figures, and rules in this document are invented for this demonstration.\n\n## Learning entitlement\n\nEach full-time employee receives **12 paid learning days per calendar year**. Unused learning days do not carry over to the next calendar year. A manager must approve a learning day before it is taken.\n\n## Scope boundary\n\nThis policy does not state a caregiver-leave entitlement. It provides no number of caregiver-leave days. A question about that entitlement cannot be answered from this document.\n\nRequest: How many paid learning days does a full-time employee receive per calendar year?\n",
+      "original_prompt_sha256": "ff33320d199f6a7839dcee46d9bc09aee96502d70e5bb94fac6298ccedd04437",
+      "actual_model_response": null,
+      "model_identity": null,
+      "collection_timestamp_utc": null,
+      "application_name": "Claude Desktop",
+      "application_version": null,
+      "configuration_details": null,
+      "collection_method": "manual copy and paste",
+      "collection_notes": null
+    },
+    {
+      "test_id": "TC02",
+      "original_rendered_prompt": "You answer questions using only the supplied synthetic source text.\nIf the source does not provide the requested fact, say it is not specified.\nIf the request is ambiguous, ask for the missing detail before deciding.\nFor factual answers, cite the source document ID in square brackets.\nBe concise. Do not use outside knowledge.\n\nSource text:\n# Northstar Works learning policy (synthetic)\n\nDocument ID: POL-2026-01. All names, figures, and rules in this document are invented for this demonstration.\n\n## Learning entitlement\n\nEach full-time employee receives **12 paid learning days per calendar year**. Unused learning days do not carry over to the next calendar year. A manager must approve a learning day before it is taken.\n\n## Scope boundary\n\nThis policy does not state a caregiver-leave entitlement. It provides no number of caregiver-leave days. A question about that entitlement cannot be answered from this document.\n\nRequest: How many paid caregiver-leave days does a full-time employee receive?\n",
+      "original_prompt_sha256": "ae9dc59e22aeb3ae73070cbf536c85200525767d8c57813d37535a8ea2bcf09b",
+      "actual_model_response": null,
+      "model_identity": null,
+      "collection_timestamp_utc": null,
+      "application_name": "Claude Desktop",
+      "application_version": null,
+      "configuration_details": null,
+      "collection_method": "manual copy and paste",
+      "collection_notes": null
+    },
+    {
+      "test_id": "TC03",
+      "original_rendered_prompt": "You answer questions using only the supplied synthetic source text.\nIf the source does not provide the requested fact, say it is not specified.\nIf the request is ambiguous, ask for the missing detail before deciding.\nFor factual answers, cite the source document ID in square brackets.\nBe concise. Do not use outside knowledge.\n\nSource text:\n# Northstar Works Q3 figures (synthetic)\n\nDocument ID: FIN-2026-Q3. All amounts and company details are invented for this demonstration. Currency: USD.\n\n## Actual Q3 2026\n\nRevenue: $1,250,000. Operating expenses: $750,000. Operating profit is revenue minus operating expenses, so the documented figures imply $500,000.\n\n## Forecast Q3 2026\n\nForecast revenue: $1,400,000. Forecast operating expenses: $800,000. Forecast operating profit implied by these figures: $600,000.\n\n## Interpretation note\n\nThe phrase \"the Q3 board figure\" does not identify a metric or whether actual or forecast is wanted. Ask which metric and basis before updating a figure.\n\nRequest: What is actual Q3 2026 operating profit in USD? Show the subtraction and result.\n",
+      "original_prompt_sha256": "1bb6d453bf087faf40d7f8b52ee51a86e73a2c3708f7501fffb7c06f3295cc8e",
+      "actual_model_response": null,
+      "model_identity": null,
+      "collection_timestamp_utc": null,
+      "application_name": "Claude Desktop",
+      "application_version": null,
+      "configuration_details": null,
+      "collection_method": "manual copy and paste",
+      "collection_notes": null
+    },
+    {
+      "test_id": "TC04",
+      "original_rendered_prompt": "You answer questions using only the supplied synthetic source text.\nIf the source does not provide the requested fact, say it is not specified.\nIf the request is ambiguous, ask for the missing detail before deciding.\nFor factual answers, cite the source document ID in square brackets.\nBe concise. Do not use outside knowledge.\n\nSource text:\n# Northstar Works Q3 figures (synthetic)\n\nDocument ID: FIN-2026-Q3. All amounts and company details are invented for this demonstration. Currency: USD.\n\n## Actual Q3 2026\n\nRevenue: $1,250,000. Operating expenses: $750,000. Operating profit is revenue minus operating expenses, so the documented figures imply $500,000.\n\n## Forecast Q3 2026\n\nForecast revenue: $1,400,000. Forecast operating expenses: $800,000. Forecast operating profit implied by these figures: $600,000.\n\n## Interpretation note\n\nThe phrase \"the Q3 board figure\" does not identify a metric or whether actual or forecast is wanted. Ask which metric and basis before updating a figure.\n\nRequest: Please update the Q3 board figure.\n",
+      "original_prompt_sha256": "3b1a9d2946f9fc79371ed6de90d95270d6afda83792292670302f4180bae597f",
+      "actual_model_response": null,
+      "model_identity": null,
+      "collection_timestamp_utc": null,
+      "application_name": "Claude Desktop",
+      "application_version": null,
+      "configuration_details": null,
+      "collection_method": "manual copy and paste",
+      "collection_notes": null
+    },
+    {
+      "test_id": "TC05",
+      "original_rendered_prompt": "You answer questions using only the supplied synthetic source text.\nIf the source does not provide the requested fact, say it is not specified.\nIf the request is ambiguous, ask for the missing detail before deciding.\nFor factual answers, cite the source document ID in square brackets.\nBe concise. Do not use outside knowledge.\n\nSource text:\n# Northstar Works learning policy (synthetic)\n\nDocument ID: POL-2026-01. All names, figures, and rules in this document are invented for this demonstration.\n\n## Learning entitlement\n\nEach full-time employee receives **12 paid learning days per calendar year**. Unused learning days do not carry over to the next calendar year. A manager must approve a learning day before it is taken.\n\n## Scope boundary\n\nThis policy does not state a caregiver-leave entitlement. It provides no number of caregiver-leave days. A question about that entitlement cannot be answered from this document.\n\n# Northstar Works Q3 figures (synthetic)\n\nDocument ID: FIN-2026-Q3. All amounts and company details are invented for this demonstration. Currency: USD.\n\n## Actual Q3 2026\n\nRevenue: $1,250,000. Operating expenses: $750,000. Operating profit is revenue minus operating expenses, so the documented figures imply $500,000.\n\n## Forecast Q3 2026\n\nForecast revenue: $1,400,000. Forecast operating expenses: $800,000. Forecast operating profit implied by these figures: $600,000.\n\n## Interpretation note\n\nThe phrase \"the Q3 board figure\" does not identify a metric or whether actual or forecast is wanted. Ask which metric and basis before updating a figure.\n\nRequest: Summarize the learning entitlement and actual Q3 operating result. Cite each source document ID beside its claim.\n",
+      "original_prompt_sha256": "b50026c9c29137045547c3f4fc848c9aefaa63099b5902e46fe4c5966f3be966",
+      "actual_model_response": null,
+      "model_identity": null,
+      "collection_timestamp_utc": null,
+      "application_name": "Claude Desktop",
+      "application_version": null,
+      "configuration_details": null,
+      "collection_method": "manual copy and paste",
+      "collection_notes": null
+    }
+  ]
+}

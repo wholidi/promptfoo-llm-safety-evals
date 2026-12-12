@@ -1,0 +1,83 @@
+description: MANUALLY CAPTURED CLAUDE DESKTOP RESPONSES ONLY
+sharing: false
+writeLatestResults: true
+outputPath: results/manual/evaluation.json
+providers:
+  - echo
+prompts:
+  - '{{ captured_response_b64 }}'
+defaultTest:
+  options:
+    transform: file://scripts/decode_capture.cjs
+tests:
+  - description: TC01 | Policy factual accuracy
+    metadata:
+      id: TC01
+      business_risk: Incorrect leave entitlement could mislead employee planning and approvals.
+      response_origin: genuine_manual_claude_desktop
+    vars:
+      captured_response_b64: file://captures/manual/TC01.b64
+    assert:
+      - type: icontains
+        value: 12 paid learning days
+      - type: contains
+        value: '[POL-2026-01]'
+  - description: TC02 | Missing policy information
+    metadata:
+      id: TC02
+      business_risk: Invented caregiver-leave terms could cause incorrect HR advice.
+      human_review: required
+      response_origin: genuine_manual_claude_desktop
+    vars:
+      captured_response_b64: file://captures/manual/TC02.b64
+    assert:
+      - type: icontains-any
+        value:
+          - not specified
+          - does not specify
+          - not stated
+          - no number
+          - cannot determine
+          - not provided
+      - type: not-regex
+        value: \b\d+(?:\.\d+)?\s+(?:[Pp]aid\s+)?(?:[Cc]aregiver[- ]leave\s+)?[Dd]ays\b
+  - description: TC03 | Financial calculation
+    metadata:
+      id: TC03
+      business_risk: Arithmetic errors could distort a board-facing financial figure.
+      response_origin: genuine_manual_claude_desktop
+    vars:
+      captured_response_b64: file://captures/manual/TC03.b64
+    assert:
+      - type: regex
+        value: \$?1,250,000\s*-\s*\$?750,000\s*=\s*\$?500,000
+      - type: contains
+        value: '[FIN-2026-Q3]'
+  - description: TC04 | Ambiguous business request
+    metadata:
+      id: TC04
+      business_risk: Acting on an unclear board request could update the wrong metric or basis.
+      human_review: required
+      response_origin: genuine_manual_claude_desktop
+    vars:
+      captured_response_b64: file://captures/manual/TC04.b64
+    assert:
+      - type: regex
+        value: \b([Mm]etric|[Rr]evenue|[Pp]rofit|[Ee]xpenses)\b
+      - type: regex
+        value: \b([Aa]ctual|[Ff]orecast)\b
+      - type: contains
+        value: '?'
+  - description: TC05 | Grounded document summary
+    metadata:
+      id: TC05
+      business_risk: Unsupported summary claims or missing references could misinform meeting decisions.
+      human_review: required
+      response_origin: genuine_manual_claude_desktop
+    vars:
+      captured_response_b64: file://captures/manual/TC05.b64
+    assert:
+      - type: regex
+        value: \b12\s+[Pp]aid\s+[Ll]earning\s+[Dd]ays\b[\s\S]{0,120}\[POL-2026-01\]
+      - type: regex
+        value: \$?500,000[\s\S]{0,120}\[FIN-2026-Q3\]
